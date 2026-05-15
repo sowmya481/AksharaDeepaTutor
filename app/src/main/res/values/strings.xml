@@ -1,0 +1,9 @@
+<resources>
+    <string name="subjects">Subjects</string>
+    <string name="math">Math</string>
+    <string name="science">Science</string>
+    <string name="social">Social</string>
+
+    <string name="chapter1">Chapter 1</string>
+    <string name="chapter2">Chapter 2</string>
+</resources>

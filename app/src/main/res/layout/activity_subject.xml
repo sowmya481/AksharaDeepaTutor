@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- TITLE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Syllabus Tracker"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- DAILY GOAL -->
+        <TextView
+            android:id="@+id/tvGoal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Daily Goal: Complete 1 Chapter"
+            android:textSize="18sp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- ================= MATH ================= -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Math"
+            android:textStyle="bold"
+            android:textSize="20sp"/>
+
+        <CheckBox
+            android:id="@+id/math1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chapter 1"/>
+
+        <CheckBox
+            android:id="@+id/math2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chapter 2"/>
+
+        <ProgressBar
+            android:id="@+id/mathProgressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"/>
+
+        <TextView
+            android:id="@+id/tvMathProgress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Math Progress: 0%"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnMathQuiz"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Start Math Quiz"/>
+
+        <!-- ================= SCIENCE ================= -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Science"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:layout_marginTop="20dp"/>
+
+        <CheckBox
+            android:id="@+id/science1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chapter 1"/>
+
+        <CheckBox
+            android:id="@+id/science2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chapter 2"/>
+
+        <ProgressBar
+            android:id="@+id/scienceProgressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"/>
+
+        <TextView
+            android:id="@+id/tvScienceProgress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Science Progress: 0%"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnScienceQuiz"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Start Science Quiz"/>
+
+        <!-- ================= SOCIAL ================= -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Social"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:layout_marginTop="20dp"/>
+
+        <CheckBox
+            android:id="@+id/social1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chapter 1"/>
+
+        <CheckBox
+            android:id="@+id/social2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chapter 2"/>
+
+        <ProgressBar
+            android:id="@+id/socialProgressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"/>
+
+        <TextView
+            android:id="@+id/tvSocialProgress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Social Progress: 0%"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnSocialQuiz"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Start Social Quiz"/>
+
+    </LinearLayout>
+
+</ScrollView>
